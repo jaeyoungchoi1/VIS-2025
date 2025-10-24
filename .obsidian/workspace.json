@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "41fd5142d73059fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "7388b144a0b37f85",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f3e980c2b0ccd55",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6841f97b23ddf941",
+    "type": "split",
+    "children": [
+      {
+        "id": "35f5714db031ae8b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2285d2d5108425e9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "981c7c7abbdddb89",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "18d32d3e9be8c93f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 310.5
+  },
+  "right": {
+    "id": "b93a08f7afb7ac0a",
+    "type": "split",
+    "children": [
+      {
+        "id": "a4cca27288c17f39",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "195ec2f05b5535e5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f9d837f9b9734939",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3468c4619790a2cf",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5e059806e1ecb7ae",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "2f3e980c2b0ccd55",
+  "lastOpenFiles": [
+    "Papers/Transportation, Buildings, and Urban Vis [Full Papers]/TraSculptor; Visual Analytics for Enhanced Decision-Making in Road Traffic Planning.md",
+    "Days/November 6, Thursday.md",
+    "Papers/Trust No One [Full Papers]/Quantifying Visualization Vibes; Measuring Socio-Indexicality at Scale.md",
+    "Authors/Michelle Morgenstern.md",
+    "Authors/Graham Jones.md",
+    "Papers/Trust No One [Full Papers]/Visualization Vibes; The Socio-Indexical Function of Visualization Design.md",
+    "Days/November 7, Friday.md",
+    "Authors/Pere-Pau Vázquez.md",
+    "Authors/Thomas Schultz.md",
+    "Authors/Thomas Höllt.md",
+    "Authors/Katja Bühler.md",
+    "Authors/H. Scharlach.md",
+    "Authors/Roy A. Ruddle.md",
+    "Authors/Jörn Kohlhammer.md",
+    "Authors/Penousal Machado.md",
+    "Authors/Pedro Martins.md",
+    "Authors/Pedro Silva.md",
+    "Authors/Christina Gillmann.md",
+    "Authors/Guido Reina.md",
+    "Authors/Christoph Garth.md",
+    "Authors/Daniel Wiegreffe.md",
+    "Authors/Andreas Kerren.md",
+    "Authors/Kostiantyn Kucher.md",
+    "Authors/Marc Streit.md",
+    "Authors/Markus Schedl.md",
+    "Authors/Klaus Eckelt.md",
+    "Papers/Reflections and Looking Forward [CG&A Papers]",
+    "Papers/Visualization Literacy [Full Papers]",
+    "Papers/Models, Methods, and Typologies [Full Papers]",
+    "Papers/Stories and the Journalists Who Tell Them [Full Papers]",
+    "Papers/Trust No One [Full Papers]",
+    "Papers/Perception & Semantics [Short Papers]",
+    "Papers/Immersive Visualization and Extended Reality [Short Papers]",
+    "Papers/Biomedical Visualization [Full Papers]",
+    "Papers/Analytics & Reasoning [Full Papers]",
+    "Papers/Interaction, Provenance, and Collaboration [Full Papers]"
+  ]
+}
